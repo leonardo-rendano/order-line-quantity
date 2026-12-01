@@ -108,4 +108,3 @@ I found some mistakes in your implementation:
 It's not show the "(with the line's pack size, for example 6)" statement.
 
 
-hendrul@gmail.com
